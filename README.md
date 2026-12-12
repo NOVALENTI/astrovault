@@ -1,5 +1,8 @@
 # AstroVault — File Integrity & Archive Intelligence
 
+**[Try the interactive browser application](https://novalenti-workbench.onrender.com/#vault)** — no installation required. This browser implementation complements the repository's original software.
+
+
 A dependency-free Python utility for building a reproducible inventory of local archives and detecting file changes using SHA-256 fingerprints.
 
 ## Capabilities
